@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bay and Bow Double Hung Windows NJ - Saddle Brook, NJ 07663</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --amber: #cc6600;
+      --amber-light: #e07a1a;
+      --amber-pale: #fff3e6;
+      --amber-mid: #fde3c5;
+      --dark: #1a0f00;
+      --charcoal: #2d1f0a;
+      --brown: #3d2000;
+      --warm-white: #fffaf5;
+      --text: #3b2200;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Source Sans 3', sans-serif; background: var(--warm-white); color: var(--text); }
+    h1,h2,h3,h4 { font-family: 'Oswald', sans-serif; letter-spacing: .02em; }
+
+    /* Hero */
+    .hero-bg {
+      background: linear-gradient(135deg, rgba(26,15,0,0.9) 0%, rgba(61,32,0,0.82) 100%),
+        url('https://deluxewindows-nj.com/wp-content/uploads/2016/05/double-hung.jpg') center/cover no-repeat;
+      background-attachment: fixed;
+    }
+
+    /* Animations */
+    .fade-up {
+      animation: fadeUp 1.2s ease forwards;
+      opacity: 0;
+    }
+    @keyframes fadeUp {
+      from { opacity:0; transform:translateY(32px); }
+      to   { opacity:1; transform:translateY(0); }
+    }
+
+    /* Amber rule */
+    .amber-rule::before {
+      content:'';
+      display:block;
+      width:64px; height:4px;
+      border-radius:2px;
+      background: var(--amber);
+      margin: 0 auto 18px;
+    }
+
+    /* Buttons */
+    .btn-amber {
+      background: var(--amber);
+      color: #fff;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 600;
+      font-size: 1rem;
+      letter-spacing: .05em;
+      padding: 14px 34px;
+      border-radius: 6px;
+      display: inline-block;
+      transition: background .2s, transform .2s;
+      text-transform: uppercase;
+    }
+    .btn-amber:hover { background: var(--amber-light); transform: translateY(-2px); }
+
+    .btn-outline-amber {
+      border: 2px solid var(--amber);
+      color: var(--amber);
+      font-family: 'Oswald', sans-serif;
+      font-weight: 600;
+      font-size: 1rem;
+      letter-spacing: .05em;
+      padding: 12px 32px;
+      border-radius: 6px;
+      display: inline-block;
+      transition: all .2s;
+      text-transform: uppercase;
+    }
+    .btn-outline-amber:hover { background: var(--amber); color: #fff; }
+
+    .btn-white-amber {
+      background: #fff;
+      color: var(--amber);
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: .05em;
+      padding: 14px 34px;
+      border-radius: 6px;
+      display: inline-block;
+      transition: all .2s;
+      text-transform: uppercase;
+    }
+    .btn-white-amber:hover { background: var(--amber-pale); }
+
+    .btn-outline-white {
+      border: 2px solid rgba(255,255,255,0.7);
+      color: #fff;
+      font-family: 'Oswald', sans-serif;
+      font-weight: 600;
+      font-size: 1rem;
+      letter-spacing: .05em;
+      padding: 12px 32px;
+      border-radius: 6px;
+      display: inline-block;
+      transition: all .2s;
+      text-transform: uppercase;
+    }
+    .btn-outline-white:hover { background: rgba(255,255,255,0.15); }
+
+    /* Nav underline */
+    nav a.nl { position:relative; }
+    nav a.nl::after {
+      content:''; position:absolute; bottom:-3px; left:0;
+      width:0; height:2px; background:var(--amber);
+      transition: width .3s;
+    }
+    nav a.nl:hover::after { width:100%; }
+
+    /* Sections */
+    .sec-warm   { background: var(--warm-white); }
+    .sec-pale   { background: var(--amber-pale); }
+    .sec-mid    { background: var(--amber-mid); }
+    .sec-dark   { background: var(--brown); }
+    .sec-charcoal { background: var(--charcoal); }
+
+    /* Cards */
+    .w-card {
+      background: #fff;
+      border: 1px solid #f0dfc0;
+      border-radius: 12px;
+      transition: transform .3s, box-shadow .3s, border-color .3s;
+      overflow: hidden;
+    }
+    .w-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 16px 40px rgba(204,102,0,0.15);
+      border-color: var(--amber);
+    }
+
+    /* Badge */
+    .badge {
+      display:inline-block;
+      background:rgba(204,102,0,0.1);
+      border:1px solid var(--amber);
+      color:var(--amber);
+      padding:4px 16px;
+      border-radius:20px;
+      font-size:.76rem;
+      font-weight:700;
+      font-family:'Oswald',sans-serif;
+      letter-spacing:.1em;
+      text-transform:uppercase;
+      margin-bottom:12px;
+    }
+
+    /* Step circle */
+    .step-circle {
+      width:54px; height:54px;
+      background: var(--amber);
+      border-radius:50%;
+      display:flex; align-items:center; justify-content:center;
+      color:#fff; font-size:1.4rem; font-weight:700;
+      font-family:'Oswald',sans-serif;
+      margin-bottom:14px;
+      box-shadow:0 4px 16px rgba(204,102,0,0.35);
+    }
+
+    /* Icon box */
+    .icon-wrap {
+      width:52px; height:52px;
+      background: var(--amber-pale);
+      border: 1px solid #f5d4a0;
+      border-radius:10px;
+      display:flex; align-items:center; justify-content:center;
+      font-size:1.6rem;
+      margin-bottom:12px;
+    }
+
+    /* FAQ */
+    details > summary { list-style:none; }
+    details > summary::after { content:'+'; float:right; font-size:1.4rem; color:var(--amber); font-weight:700; }
+    details[open] > summary::after { content:'−'; }
+
+    /* Divider line */
+    .amber-divider {
+      width:100%; height:4px;
+      background: linear-gradient(90deg, transparent, var(--amber), transparent);
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav style="background:rgba(26,15,0,0.97);" class="fixed w-full z-50 backdrop-blur-md shadow-xl border-b border-white border-opacity-5">
+    <div class="container mx-auto flex justify-between items-center py-4 px-6">
+
+      <!-- Logo -->
+      <a href="#" class="flex items-center gap-3">
+        <div style="width:40px;height:40px;background:var(--amber);border-radius:8px;display:flex;align-items:center;justify-content:center;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2">
+            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+            <polyline points="9 22 9 12 15 12 15 22"/>
+          </svg>
+        </div>
+        <span style="font-family:'Oswald',sans-serif;font-size:1.15rem;color:#fff;font-weight:600;line-height:1.2;letter-spacing:.03em;">
+          Bay and Bow <br><span style="color:var(--amber);font-size:.85rem;font-weight:500;">Double Hung Windows</span>
+        </span>
+      </a>
+
+      <!-- Links -->
+      <div class="space-x-5 hidden md:flex text-sm text-gray-300" style="font-family:'Oswald',sans-serif;letter-spacing:.05em;">
+        <a href="#why"      class="nl hover:text-white uppercase">Why Us</a>
+        <a href="#process"  class="nl hover:text-white uppercase">Process</a>
+        <a href="#services" class="nl hover:text-white uppercase">Services</a>
+        <a href="#features" class="nl hover:text-white uppercase">Features</a>
+        <a href="#faqs"     class="nl hover:text-white uppercase">FAQs</a>
+        <a href="#contact"  class="nl hover:text-white uppercase">Contact</a>
+      </div>
+
+      <a href="tel:+19734333758" class="btn-amber text-sm hidden md:inline-block">📞 Call Now</a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <header class="hero-bg h-screen flex items-center justify-center text-center">
+    <div class="max-w-4xl mx-auto px-6 fade-up">
+      <div class="badge" style="background:rgba(204,102,0,0.25);border-color:var(--amber);color:#ffd699;">
+      </div>
+      <h1 class="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight" style="text-shadow:0 4px 28px rgba(0,0,0,0.6);">
+        How Double Hung Windows Improve Ventilation  <span style="color:var(--amber);">and Energy Efficiency</span>
+      </h1>
+      <p class="text-lg md:text-xl mb-10 max-w-2xl mx-auto leading-relaxed" style="color:#f5ddb5;">
+        Classic window styles, cheap prices, custom glazing options, and expert installation for residential &amp; commercial properties throughout New Jersey.
+      </p>
+      <div class="flex flex-wrap gap-4 justify-center">
+        <a href="tel:+19734333758" class="btn-amber text-lg">📞 (973) 433-3758</a>
+        <a href="https://deluxewindows-nj.com/contact/" target="_blank" class="btn-outline-white text-lg">🌐 Visit Our Website</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="amber-divider"></div>
+
+  <!-- ===== WHY US ===== -->
+  <section id="why" class="py-20 sec-warm">
+    <div class="container mx-auto px-6 text-center max-w-4xl">
+      <div class="amber-rule"></div>
+      <h2 class="text-3xl md:text-4xl font-bold mb-6" style="color:var(--brown);">Why Choose Bay and Bow Double Hung Windows NJ</h2>
+      <p class="leading-relaxed mb-6 text-lg" style="color:#4a2e00;">
+        Have you recently considered remodeling or rebuilding a property in NJ? Are you looking to effect a classic touch on your window installation? If so, you're probably looking to achieve this with a bay or bow window fixture — and we offer the combination of <strong>cheap prices</strong> and the <strong>best service available</strong>. We can handle any sort of residential window installer job.
+      </p>
+      <p class="leading-relaxed text-lg" style="color:#4a2e00;">
+        We combine our penchant for exceptional customer service with an unbeatable array of <strong>double hung windows for sale</strong>. Regardless of your desired style or planned installation budget, we can handle your NJ window job. We also help you select specific window glazing and treatment — UV protection, thermal insulation, durability, ease of cleaning, and much more. Your installation will be <strong>fully customized</strong>.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== PROCESS ===== -->
+  <section id="process" class="py-20 sec-pale">
+    <div class="container mx-auto px-6 max-w-5xl">
+      <div class="text-center mb-14">
+        <div class="amber-rule"></div>
+        <h2 class="text-3xl md:text-4xl font-bold" style="color:var(--brown);">How Bay and Bow Windows NJ Works</h2>
+      </div>
+
+      <div class="space-y-16">
+
+        <!-- Step 1 -->
+        <div class="md:flex items-center gap-12">
+          <div class="md:w-1/2 mb-8 md:mb-0 rounded-2xl overflow-hidden shadow-2xl" style="border:3px solid #f5d4a0;">
+            <img src="https://deluxewindows-nj.com/wp-content/uploads/2016/05/double-hung.jpg"
+                 onerror="this.src='https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80'"
+                 alt="Double Hung Window" class="w-full h-72 object-cover"/>
+          </div>
+          <div class="md:w-1/2">
+            
+           
+            <h3 class="text-2xl font-bold mb-3" style="color:var(--brown);">Free In-Home Consultation &amp; Window Assessment</h3>
+            <p style="color:#4a2e00;" class="leading-relaxed">Every project begins with a detailed in-home consultation. Our window experts visit your property in Saddle Brook or anywhere in NJ, evaluate your current windows, discuss your style preferences, and provide an honest, pressure-free estimate — all at no cost.</p>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="md:flex items-center gap-12 flex-row-reverse">
+          <div class="md:w-1/2 mb-8 md:mb-0 rounded-2xl overflow-hidden shadow-2xl" style="border:3px solid #f5d4a0;">
+            <img src="https://deluxewindows-nj.com/wp-content/uploads/2017/12/img_76661-640.jpg"
+                 onerror="this.src='https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800&q=80'"
+                 alt="Bay Bow Window Selection" class="w-full h-72 object-cover"/>
+          </div>
+          <div class="md:w-1/2">
+            
+           
+            <h3 class="text-2xl font-bold mb-3" style="color:var(--brown);">Custom Glazing Selection &amp; Affordable Pricing</h3>
+            <p style="color:#4a2e00;" class="leading-relaxed">We provide clear, itemized estimates with no hidden fees. Select from our wide range of <a href="https://deluxewindows-nj.com/contact/" style="color:var(--amber);" class="underline font-bold">bay, bow, and double hung windows</a>, and customize your glazing treatment for UV protection, thermal insulation, and more — all within your budget.</p>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="md:flex items-center gap-12">
+          <div class="md:w-1/2 mb-8 md:mb-0 rounded-2xl overflow-hidden shadow-2xl" style="border:3px solid #f5d4a0;">
+            <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=800&q=80"
+                 alt="Window Installation NJ" class="w-full h-72 object-cover"/>
+          </div>
+          <div class="md:w-1/2">
+            
+            
+            <h3 class="text-2xl font-bold mb-3" style="color:var(--brown);">Professional Installation &amp; Peace of Mind</h3>
+            <p style="color:#4a2e00;" class="leading-relaxed">Our expert installers arrive on schedule, follow a strict adherence to plan, and deliver the results you're seeking. We maintain clean job sites, treat your property with full respect, and guarantee your satisfaction — delivering beautiful windows that stand the test of time.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section id="services" class="py-20 sec-warm">
+    <div class="container mx-auto px-6 max-w-6xl text-center">
+      <div class="amber-rule"></div>
+      <h2 class="text-3xl md:text-4xl font-bold mb-12" style="color:var(--brown);">Our Window Services</h2>
+
+      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6 text-left">
+
+        <div class="w-card p-6">
+          <div class="icon-wrap">🏰</div>
+          <h3 class="text-lg font-bold mb-2" style="color:var(--brown);">Bay Windows</h3>
+          <p class="text-sm leading-relaxed" style="color:#5a3a10;">Stunning bay window installations that project outward, adding dramatic architectural charm and extra interior space to any NJ home.</p>
+        </div>
+
+        <div class="w-card p-6">
+          <div class="icon-wrap">🌅</div>
+          <h3 class="text-lg font-bold mb-2" style="color:var(--brown);">Bow Windows</h3>
+          <p class="text-sm leading-relaxed" style="color:#5a3a10;">Elegant curved bow windows creating a sweeping panoramic view and a graceful, classic look perfect for NJ residential properties.</p>
+        </div>
+
+        <div class="w-card p-6">
+          <div class="icon-wrap">🪟</div>
+          <h3 class="text-lg font-bold mb-2" style="color:var(--brown);">Double Hung Windows</h3>
+          <p class="text-sm leading-relaxed" style="color:#5a3a10;">Traditional double hung windows with two operable sashes that tilt in for easy cleaning — fully customized to your home's style.</p>
+        </div>
+
+        <div class="w-card p-6">
+          <div class="icon-wrap">🔄</div>
+          <h3 class="text-lg font-bold mb-2" style="color:var(--brown);">Window Replacement</h3>
+          <p class="text-sm leading-relaxed" style="color:#5a3a10;">Seamless replacement of old, drafty, or damaged windows with premium energy-efficient alternatives at NJ's best prices.</p>
+        </div>
+
+        <div class="w-card p-6">
+          <div class="icon-wrap">🔬</div>
+          <h3 class="text-lg font-bold mb-2" style="color:var(--brown);">Custom Window Glazing</h3>
+          <p class="text-sm leading-relaxed" style="color:#5a3a10;">Choose your glazing for UV protection, thermal insulation, durability, or ease of cleaning. Fully customized for your specific needs.</p>
+        </div>
+
+        <div class="w-card p-6">
+          <div class="icon-wrap">🏠</div>
+          <h3 class="text-lg font-bold mb-2" style="color:var(--brown);">Residential Installation</h3>
+          <p class="text-sm leading-relaxed" style="color:#5a3a10;">Complete residential window installation across Bergen County and all of NJ — no job too big or too small.</p>
+        </div>
+
+        <div class="w-card p-6">
+          <div class="icon-wrap">🧱</div>
+          <h3 class="text-lg font-bold mb-2" style="color:var(--brown);">Vinyl Windows</h3>
+          <p class="text-sm leading-relaxed" style="color:#5a3a10;">Low-maintenance, energy-efficient vinyl windows in a wide variety of styles and sizes for any NJ property.</p>
+        </div>
+
+        <div class="w-card p-6">
+          <div class="icon-wrap">🔩</div>
+          <h3 class="text-lg font-bold mb-2" style="color:var(--brown);">Aluminum Windows</h3>
+          <p class="text-sm leading-relaxed" style="color:#5a3a10;">Sleek, strong aluminum frame windows built for long-term performance and a clean contemporary aesthetic.</p>
+        </div>
+
+        <div class="w-card p-6">
+          <div class="icon-wrap">🌿</div>
+          <h3 class="text-lg font-bold mb-2" style="color:var(--brown);">Casement &amp; Sliding Windows</h3>
+          <p class="text-sm leading-relaxed" style="color:#5a3a10;">Versatile casement and sliding window options for superior ventilation and a modern, streamlined look.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== KEY FEATURES ===== -->
+  <section id="features" class="py-20 sec-mid">
+    <div class="container mx-auto px-6 text-center max-w-6xl">
+      <div class="amber-rule"></div>
+      <h2 class="text-3xl md:text-4xl font-bold mb-14" style="color:var(--brown);">Key Features of Bay and Bow Double Hung Windows NJ</h2>
+
+      <div class="grid gap-8 md:grid-cols-2">
+
+        <div class="w-card p-7 text-left">
+          <h3 class="text-xl font-bold mb-3" style="color:var(--brown);">Classic Bay &amp; Bow Window Specialists</h3>
+          <p class="leading-relaxed" style="color:#4a2e00;">
+            <a href="https://deluxewindows-nj.com/contact/" style="color:var(--amber);" class="underline font-bold">Bay and Bow Double Hung Windows NJ</a> specializes in the classic window styles that add timeless elegance to any home. Our expertise in bay and bow windows is unmatched in the Saddle Brook and Bergen County area.
+          </p>
+        </div>
+
+        <div class="w-card p-7 text-left">
+          <h3 class="text-xl font-bold mb-3" style="color:var(--brown);">Cheap Prices — No Compromises</h3>
+          <p class="leading-relaxed" style="color:#4a2e00;">
+            We offer some of the most competitive window pricing in all of New Jersey. Our affordable rates are paired with premium products and top-tier craftsmanship — proving that cheap prices and quality service can absolutely go hand in hand.
+          </p>
+        </div>
+
+        <div class="w-card p-7 text-left">
+          <h3 class="text-xl font-bold mb-3" style="color:var(--brown);">Custom Glazing &amp; Window Treatment Options</h3>
+          <p class="leading-relaxed" style="color:#4a2e00;">
+            We help you select specific window glazing and treatment based on your priorities: UV protection, thermal insulation, durability, ease of cleaning, and much more. Your double hung window installation will be <a href="https://deluxewindows-nj.com/contact/" style="color:var(--amber);" class="underline font-bold">fully customized</a> to your needs.
+          </p>
+        </div>
+
+        <div class="w-card p-7 text-left">
+          <h3 class="text-xl font-bold mb-3" style="color:var(--brown);">Peace of Mind &amp; Strict Adherence to Plan</h3>
+          <p class="leading-relaxed" style="color:#4a2e00;">
+            We offer peace of mind through our commitment to transparency, timely execution, and clean job sites. We deliver exactly the results you're seeking — on time, on budget, and to the highest standard of craftsmanship.
+          </p>
+        </div>
+
+        <div class="w-card p-7 text-left">
+          <h3 class="text-xl font-bold mb-3" style="color:var(--brown);">All Window Styles — No Job Too Big or Small</h3>
+          <p class="leading-relaxed" style="color:#4a2e00;">
+            From a single double hung window replacement to a full bay window installation across your home — regardless of your desired style or budget, we handle every NJ window job with equal dedication and expertise.
+          </p>
+        </div>
+
+        <div class="w-card p-7 text-left">
+          <h3 class="text-xl font-bold mb-3" style="color:var(--brown);">Local Saddle Brook &amp; Bergen County Service</h3>
+          <p class="leading-relaxed" style="color:#4a2e00;">
+            Proudly based in Saddle Brook, NJ, we serve the entire Bergen County area and beyond. Our local knowledge, personal touch, and dedication to the communities we work in set us apart from larger, impersonal window companies.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- CTA Info Block -->
+      <div class="mt-16 rounded-2xl p-10 text-center" style="background: linear-gradient(135deg, var(--brown), var(--dark)); color:#fff;">
+        <h3 class="text-2xl md:text-3xl font-bold mb-5" style="color:#ffd699;">Bay, Bow &amp; Double Hung Window Experts Near You in NJ</h3>
+        <p style="color:#f5ddb5;" class="mb-2">Call <strong>Bay and Bow Double Hung Windows NJ</strong> at <a href="tel:+19734333758" style="color:var(--amber);" class="underline font-bold">(973) 433-3758</a></p>
+        <p style="color:#f5ddb5;" class="mb-2">Visit us: <a href="https://www.google.com/maps?cid=5589075324763615400" target="_blank" style="color:var(--amber);" class="underline font-bold">Saddle Brook, NJ 07663</a></p>
+        <p style="color:#f5ddb5;">Website: <a href="https://deluxewindows-nj.com/contact/" target="_blank" style="color:var(--amber);" class="underline font-bold">deluxewindows-nj.com</a></p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FAQs ===== -->
+  <section id="faqs" class="py-20 sec-warm">
+    <div class="container mx-auto px-6 max-w-4xl">
+      <div class="text-center mb-12">
+        <div class="amber-rule"></div>
+        <h2 class="text-3xl md:text-4xl font-bold" style="color:var(--brown);">FAQs: Bay, Bow &amp; Double Hung Windows</h2>
+      </div>
+      <div class="space-y-4">
+
+        <details class="p-5 rounded-xl sec-pale border" style="border-color:#f5d4a0;">
+          <summary class="cursor-pointer font-bold" style="color:var(--brown);">1. What window services does Bay and Bow Double Hung Windows NJ offer?</summary>
+          <p class="mt-3 leading-relaxed" style="color:#4a2e00;">We specialize in bay windows, bow windows, and double hung windows for residential properties across New Jersey. We also offer full window replacement, custom glazing selection, vinyl and aluminum windows, casement, and sliding window installation throughout Bergen County and all of NJ.</p>
+        </details>
+
+        <details class="p-5 rounded-xl sec-pale border" style="border-color:#f5d4a0;">
+          <summary class="cursor-pointer font-bold" style="color:var(--brown);">2. What is the difference between a bay window and a bow window?</summary>
+          <p class="mt-3 leading-relaxed" style="color:#4a2e00;">A bay window typically consists of three panels — a large center pane flanked by two angled side panels — projecting outward from the wall. A bow window is made of four or more panels forming a gentle curved arc. Both add architectural beauty, natural light, and interior space to any home.</p>
+        </details>
+
+        <details class="p-5 rounded-xl sec-pale border" style="border-color:#f5d4a0;">
+          <summary class="cursor-pointer font-bold" style="color:var(--brown);">3. Can I customize my double hung window glazing?</summary>
+          <p class="mt-3 leading-relaxed" style="color:#4a2e00;">Absolutely. We help you select specific window glazing and treatment based on your priorities — UV protection, thermal insulation, durability, ease of cleaning, and more. Every double hung window installation we complete is fully customized to your individual requirements and preferences.</p>
+        </details>
+
+        <details class="p-5 rounded-xl sec-pale border" style="border-color:#f5d4a0;">
+          <summary class="cursor-pointer font-bold" style="color:var(--brown);">4. How affordable are your NJ window prices?</summary>
+          <p class="mt-3 leading-relaxed" style="color:#4a2e00;">We offer some of the most competitive window rates available in New Jersey. We believe quality bay, bow, and double hung windows should be accessible to every homeowner — regardless of budget. Call us for a free, no-obligation estimate and see for yourself.</p>
+        </details>
+
+        <details class="p-5 rounded-xl sec-pale border" style="border-color:#f5d4a0;">
+          <summary class="cursor-pointer font-bold" style="color:var(--brown);">5. How long does a bay or bow window installation take?</summary>
+          <p class="mt-3 leading-relaxed" style="color:#4a2e00;">Most bay and bow window installations are completed within 1–2 days depending on the size and complexity of the project. Our team provides a clear project timeline during your free in-home consultation so you know exactly what to expect from start to finish.</p>
+        </details>
+
+        <details class="p-5 rounded-xl sec-pale border" style="border-color:#f5d4a0;">
+          <summary class="cursor-pointer font-bold" style="color:var(--brown);">6. How do I get a free estimate for my NJ window project?</summary>
+          <p class="mt-3 leading-relaxed" style="color:#4a2e00;">Simply call us at <a href="tel:+19734333758" style="color:var(--amber);" class="underline font-bold">(973) 433-3758</a> or visit <a href="https://deluxewindows-nj.com/contact/" style="color:var(--amber);" class="underline font-bold">deluxewindows-nj.com</a>. We're available Monday–Friday 10am–6pm and Saturday 10am–3pm. Our team will schedule a convenient free in-home consultation at your Saddle Brook or Bergen County property.</p>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT / CTA ===== -->
+  <section id="contact" class="py-20" style="background: linear-gradient(135deg, #cc6600 0%, #7a3a00 100%);">
+    <div class="text-center px-6">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white">Transform Your NJ Home with Beautiful Windows!</h2>
+      <p class="mb-8 text-lg max-w-xl mx-auto leading-relaxed" style="color:#ffe0b5;">Classic bay, bow &amp; double hung windows with custom glazing — at NJ's most affordable prices.</p>
+      <div class="flex flex-wrap gap-4 justify-center mb-14">
+        <a href="tel:+19734333758" class="btn-white-amber text-lg px-8 py-4 rounded-xl">📞 (973) 433-3758</a>
+        <a href="https://deluxewindows-nj.com/contact/" target="_blank" class="btn-outline-white text-lg px-8 py-4 rounded-xl">🌐 Visit Website</a>
+      </div>
+
+      <!-- Map -->
+      <div class="flex justify-center">
+        <div class="rounded-2xl overflow-hidden shadow-2xl" style="max-width:820px;width:100%;border:3px solid rgba(255,255,255,0.2);">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d24112.0!2d-74.0959!3d40.8967!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2f8e56b2b4c1d%3A0x4d7efeae7c5f89e8!2sSaddle%20Brook%2C%20NJ%2007663!5e0!3m2!1sen!2sus!4v1717000000002"
+            width="100%"
+            height="400"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-7 text-center text-sm" style="background:#0f0800;color:#8a6030;">
+    &copy; <span id="year"></span> Bay and Bow Double Hung Windows NJ |
+    <a href="https://deluxewindows-nj.com/contact/" target="_blank" style="color:var(--amber);" class="hover:underline">deluxewindows-nj.com</a><br/>
+    <span style="color:#6a4020;">Saddle Brook, NJ 07663 &nbsp;|&nbsp; Mon–Fri 10am–6pm &nbsp;|&nbsp; Sat 10am–3pm</span>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
